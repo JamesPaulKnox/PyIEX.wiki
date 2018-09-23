@@ -1,0 +1,1 @@
+This module contains miscellaneous functions I haven't found an appropriate home for. At least until v1, functions here are subject to eventually finding a better home in a relevant module. See individual docs for the functions.
