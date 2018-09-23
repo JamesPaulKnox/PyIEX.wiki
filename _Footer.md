@@ -1,0 +1,1 @@
+This project uses IEX's API for all data. As such, I am obligated to disclaim the following: **“Data provided for free by [IEX](https://iextrading.com/developer). [View IEX’s Terms of Use](https://iextrading.com/api-exhibit-a/).”**
